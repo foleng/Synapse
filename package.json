@@ -1,0 +1,30 @@
+{
+  "name": "synapse",
+  "version": "0.1.0",
+  "description": "A lightweight IoC framework for TypeScript",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rmdir /s /q dist 2>nul || true"
+  },
+  "keywords": [
+    "ioc",
+    "di",
+    "dependency-injection",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.19.39",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "reflect-metadata": "^0.2.2"
+  }
+}

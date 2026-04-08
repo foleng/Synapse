@@ -1,0 +1,13 @@
+{
+  "name": "@synapse/common",
+  "version": "0.1.0",
+  "description": "Common utilities and interfaces for Synapse framework",
+  "main": "index.ts",
+  "types": "index.ts",
+  "exports": {
+    ".": {
+      "import": "./index.ts",
+      "require": "./index.ts"
+    }
+  }
+}

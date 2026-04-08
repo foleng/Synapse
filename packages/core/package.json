@@ -1,0 +1,16 @@
+{
+  "name": "@synapse/core",
+  "version": "0.1.0",
+  "description": "Core IoC container and framework engine for Synapse",
+  "main": "index.ts",
+  "types": "index.ts",
+  "exports": {
+    ".": {
+      "import": "./index.ts",
+      "require": "./index.ts"
+    }
+  },
+  "dependencies": {
+    "@synapse/common": "file:../common"
+  }
+}
