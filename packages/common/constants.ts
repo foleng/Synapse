@@ -11,6 +11,7 @@ export const METADATA_KEYS = {
   PARAM: 'synapse:param',
   QUERY: 'synapse:query',
   PARAMS: 'synapse:params', // 用于存储方法参数的配置
+  EXPORTS: 'synapse:exports',
 };
 
 // 定义参数类型的枚举，方便内部识别

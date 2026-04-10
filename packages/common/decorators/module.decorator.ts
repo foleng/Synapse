@@ -13,5 +13,6 @@ export function Module(metadata: ModuleMetadata): ClassDecorator {
     Reflect.defineMetadata(METADATA_KEYS.IMPORTS, metadata.imports || [], target);
     Reflect.defineMetadata(METADATA_KEYS.PROVIDERS, metadata.providers || [], target);
     Reflect.defineMetadata(METADATA_KEYS.CONTROLLERS, metadata.controllers || [], target);
+    Reflect.defineMetadata(METADATA_KEYS.EXPORTS, metadata.exports || [], target);
   };
 }

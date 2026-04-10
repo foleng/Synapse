@@ -1,4 +1,4 @@
-import { Controller, Get, Post, Body, Param } from '@synapse/common';
+import { Controller, Get, Post, Body, Param, NotFoundException } from 'e:/me/Synapse/packages/common';
 import { LoginService } from './login.service';
 
 @Controller('auth')
@@ -13,5 +13,11 @@ export class LoginController {
   @Get('validate/:token')
   async validateToken(@Param('token') token: string) {
     return this.loginService.validateToken(token);
+  }
+
+  @Get('logout')
+  async logout() {
+    throw new NotFoundException("token not found");
+    return { message: 'logout success', statusCode: 200 };
   }
 }

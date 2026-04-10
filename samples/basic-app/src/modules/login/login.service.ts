@@ -1,7 +1,10 @@
-import { Injectable } from '@synapse/common';
+import { Injectable } from 'e:/me/Synapse/packages/common';
+import { UserProfileService } from '../user/user-profile.service';
 
 @Injectable()
 export class LoginService {
+  constructor(private userProfileService: UserProfileService) {}
+
   private users = [
     { id: 1, username: 'admin', password: '123456', role: 'admin' },
     { id: 2, username: 'user', password: '123456', role: 'user' }
@@ -12,12 +15,15 @@ export class LoginService {
     if (!user) {
       throw new Error('Invalid username or password');
     }
+    
+    // 获取用户资料
+    const profile = this.userProfileService.getProfile(user.id);
+    
     return {
       token: `token-${user.id}`,
       user: {
-        id: user.id,
-        username: user.username,
-        role: user.role
+        ...user,
+        ...profile
       }
     };
   }
